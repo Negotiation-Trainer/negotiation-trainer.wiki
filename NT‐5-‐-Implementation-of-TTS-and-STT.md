@@ -1,4 +1,4 @@
-![image](https://github.com/Negotiation-Trainer/negotiation-trainer/assets/44977618/69a9413e-9cb6-4f02-83d4-4b49921c2e16)
+![STT TTS](https://github.com/Negotiation-Trainer/negotiation-trainer/assets/44977618/86baa8f7-dafa-4f6e-9d25-1fc322a9ce75)
 ## Text to Speech
 Text to speech will be used by the dialogue system trough the speech presenter to give the ai players a voice. To have a flexible solution the actual implementation is build against an interface making it easy to swap out the specific text to speech implementation. The interface looks like this: 
 
